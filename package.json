@@ -1,0 +1,8 @@
+{
+  "name": "@siaas/skills-catalog",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node scripts/validate-skills.mjs"}
+}
